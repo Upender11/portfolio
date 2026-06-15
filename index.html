@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Upender Daram - Software Developer, AI Enthusiast, and Full Stack Developer. High-quality web applications, Machine Learning models, and AI automation.">
+    <meta name="keywords" content="Upender Daram, Software Developer, AI Developer, Full Stack Developer, Machine Learning, React, Node.js, TensorFlow, Portfolio">
+    <meta name="author" content="Upender Daram">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://github.com/Upender11">
+    <meta property="og:title" content="Upender Daram | Software Developer & AI Enthusiast">
+    <meta property="og:description" content="Discover the portfolio of Upender Daram, specializing in Full Stack Web Development, Machine Learning, and AI Agents.">
+    <meta property="og:image" content="assets/avatar.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Upender Daram | Software Developer & AI Enthusiast">
+    <meta property="twitter:description" content="Discover the portfolio of Upender Daram, specializing in Full Stack Web Development, Machine Learning, and AI Agents.">
+    <meta property="twitter:image" content="assets/avatar.png">
+
+    <title>Upender Daram | Software Developer & AI Engineer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-regular/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Core Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Particle Overlay Canvas -->
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="navbar-header glass-container">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" aria-label="Upender Daram Home">
+                <span class="logo-bracket">&lt;</span>UD<span class="logo-accent">.dev</span><span class="logo-bracket">&gt;</span>
+            </a>
+            <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav id="primary-navigation" class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#journey" class="nav-link">Journey</a></li>
+                    <li><a href="#contact" class="nav-link-btn glass-btn">Contact Me</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container container">
+                <div class="hero-content">
+                    <span class="hero-badge">Open to Internships & SDE Opportunities</span>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Upender Daram</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        <span id="typing-text"></span><span class="cursor" aria-hidden="true">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Engineering Student | Full Stack Developer | AI Enthusiast
+                        <br><br>
+                        Passionate about building scalable web applications, machine learning solutions, and AI-powered systems that solve real-world problems.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary magnetic-btn">
+                            <span>View Projects</span>
+                            <i class="fa-solid fa-arrow-right-long btn-icon"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary magnetic-btn">
+                            <span>Get in Touch</span>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/Upender11" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile" class="social-icon-btn">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/upender-daram-7497502a5/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="social-icon-btn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:upenderdaram11@gmail.com" aria-label="Email Upender" class="social-icon-btn">
+                            <i class="fa-regular fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down-indicator" aria-hidden="true">
+                <a href="#about" aria-label="Scroll to About Me">
+                    <span class="mouse-wheel"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="accent-number">01.</span> About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text-container">
+                        <p class="about-lead">
+                            I am an engineering student passionate about software development, artificial intelligence, and machine learning.
+                        </p>
+                        <p class="about-body">
+                            I enjoy building full-stack applications, exploring AI technologies, and solving challenging problems through technology.
+                        </p>
+                        <p class="about-body">
+                            My interests include web development, machine learning, database systems, automation, and modern software engineering practices.
+                        </p>
+                        <p class="about-body">
+                            I continuously learn new technologies and work on projects that help me strengthen both my technical and problem-solving skills.
+                        </p>
+                        <div class="about-status-box glass-container">
+                            <i class="fa-solid fa-graduation-cap status-icon"></i>
+                            <div class="status-content">
+                                <h4>Career Aspirations</h4>
+                                <p>Passionate about creating innovative software solutions and leveraging AI to solve real-world challenges while continuously learning and growing as an engineer.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-graphic-container">
+                        <div class="avatar-card glass-container">
+                            <div class="avatar-glow"></div>
+                            <div class="avatar-frame">
+                                <img src="assets/avatar.png" alt="Upender Daram - AI Developer Graphic" class="avatar-image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="accent-number">02.</span> Technical Skills</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="skills-grid">
+                    <!-- Programming languages -->
+                    <div class="skill-card glass-container">
+                        <div class="skill-card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Programming</h3>
+                        <div class="skill-list">
+                            <span class="skill-badge"><i class="fa-brands fa-java skill-icon-java"></i> Java</span>
+                            <span class="skill-badge"><i class="fa-brands fa-python skill-icon-python"></i> Python</span>
+                        </div>
+                    </div>
+
+                    <!-- AI & Machine Learning -->
+                    <div class="skill-card glass-container">
+                        <div class="skill-card-icon"><i class="fa-solid fa-brain"></i></div>
+                        <h3>AI / ML & Automation</h3>
+                        <div class="skill-list">
+                            <span class="skill-badge"><i class="fa-solid fa-bezier-curve"></i> Machine Learning</span>
+                            <span class="skill-badge"><i class="fa-solid fa-robot"></i> AI Agents</span>
+                            <span class="skill-badge"><i class="fa-solid fa-network-wired"></i> TensorFlow</span>
+                            <span class="skill-badge"><i class="fa-solid fa-chart-simple"></i> Power BI</span>
+                            <span class="skill-badge"><i class="fa-solid fa-infinity"></i> N8N Automation</span>
+                        </div>
+                    </div>
+
+                    <!-- Frontend Development -->
+                    <div class="skill-card glass-container">
+                        <div class="skill-card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Frontend</h3>
+                        <div class="skill-list">
+                            <span class="skill-badge"><i class="fa-brands fa-html5 skill-icon-html"></i> HTML</span>
+                            <span class="skill-badge"><i class="fa-brands fa-css3-alt skill-icon-css"></i> CSS</span>
+                            <span class="skill-badge"><i class="fa-brands fa-js-square skill-icon-js"></i> JavaScript</span>
+                            <span class="skill-badge"><i class="fa-brands fa-react skill-icon-react"></i> React</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend Development -->
+                    <div class="skill-card glass-container">
+                        <div class="skill-card-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3>Backend</h3>
+                        <div class="skill-list">
+                            <span class="skill-badge"><i class="fa-brands fa-node-js skill-icon-node"></i> Node.js</span>
+                            <span class="skill-badge"><i class="fa-solid fa-gears"></i> Express.js</span>
+                        </div>
+                    </div>
+
+                    <!-- Database Management -->
+                    <div class="skill-card glass-container">
+                        <div class="skill-card-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3>Database</h3>
+                        <div class="skill-list">
+                            <span class="skill-badge"><i class="fa-solid fa-leaf skill-icon-mongo"></i> MongoDB</span>
+                            <span class="skill-badge"><i class="fa-solid fa-table"></i> SQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section id="projects" class="projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="accent-number">03.</span> Featured Work</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-container">
+                        <div class="project-glow"></div>
+                        <div class="project-card-header">
+                            <div class="project-folder"><i class="fa-regular fa-folder-open"></i></div>
+                            <div class="project-links">
+                                <a href="https://github.com/Upender11/ecommerce" target="_blank" rel="noopener noreferrer" aria-label="E-Commerce GitHub Repository" class="project-link-btn">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-title">E-Commerce Application</h3>
+                            <p class="project-description">
+                                A high-performance, responsive digital storefront featuring interactive shopping carts, user sessions, dynamic search/filter utilities, and an optimized order routing mechanism.
+                            </p>
+                        </div>
+                        <div class="project-card-footer">
+                            <ul class="project-tech-list">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>Node.js</li>
+                                <li>Express.js</li>
+                                <li>MongoDB</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-container">
+                        <div class="project-glow"></div>
+                        <div class="project-card-header">
+                            <div class="project-folder"><i class="fa-regular fa-folder-open"></i></div>
+                            <div class="project-links">
+                                <a href="https://github.com/Upender11/Customer-Churn-Prediction" target="_blank" rel="noopener noreferrer" aria-label="Customer Churn Prediction GitHub Repository" class="project-link-btn">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-title">Customer Churn Prediction</h3>
+                            <p class="project-description">
+                                Machine learning pipelines that analyze behavior to predict customer attrition. Implements exploratory data analysis, feature scaling, model tuning, and predictive metrics.
+                            </p>
+                        </div>
+                        <div class="project-card-footer">
+                            <ul class="project-tech-list">
+                                <li>Python</li>
+                                <li>Machine Learning</li>
+                                <li>TensorFlow</li>
+                                <li>Pandas</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass-container">
+                        <div class="project-glow"></div>
+                        <div class="project-card-header">
+                            <div class="project-folder"><i class="fa-regular fa-folder-open"></i></div>
+                            <div class="project-links">
+                                <a href="https://github.com/Upender11/Travel-Booking-Database-Management-System" target="_blank" rel="noopener noreferrer" aria-label="Travel Booking DBMS GitHub Repository" class="project-link-btn">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-title">Travel Booking DBMS</h3>
+                            <p class="project-description">
+                                A robust relational database schema designed to model travel reservations, passenger details, flights, and accommodations. Optimizes queries for transactions and reporting.
+                            </p>
+                        </div>
+                        <div class="project-card-footer">
+                            <ul class="project-tech-list">
+                                <li>SQL</li>
+                                <li>Database Design</li>
+                                <li>Java</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card glass-container">
+                        <div class="project-glow"></div>
+                        <div class="project-card-header">
+                            <div class="project-folder"><i class="fa-regular fa-folder-open"></i></div>
+                            <div class="project-links">
+                                <a href="https://github.com/Upender11/Zomato-Restaurant-Analysis" target="_blank" rel="noopener noreferrer" aria-label="Zomato Restaurant Analysis GitHub Repository" class="project-link-btn">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="project-card-body">
+                            <h3 class="project-title">Zomato Restaurant Analysis</h3>
+                            <p class="project-description">
+                                An analytical exploration of restaurant trends, user preferences, and pricing dynamics. Uses rich visual dashboards to draw actionable business intelligence.
+                            </p>
+                        </div>
+                        <div class="project-card-footer">
+                            <ul class="project-tech-list">
+                                <li>Power BI</li>
+                                <li>Python</li>
+                                <li>Data Analysis</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Learning Journey Section -->
+        <section id="journey" class="journey-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="accent-number">04.</span> Experience & Journey</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content glass-container">
+                            <span class="timeline-date">Foundation</span>
+                            <h3 class="timeline-title">Web Development</h3>
+                            <p class="timeline-text">
+                                Started my development journey by learning HTML, CSS, and JavaScript and building responsive websites.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content glass-container">
+                            <span class="timeline-date">Backend Mastery</span>
+                            <h3 class="timeline-title">Full Stack Development</h3>
+                            <p class="timeline-text">
+                                Expanded into backend development using Node.js, Express.js, MongoDB, and SQL to build complete web applications.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content glass-container">
+                            <span class="timeline-date">Data Intelligence</span>
+                            <h3 class="timeline-title">Machine Learning</h3>
+                            <p class="timeline-text">
+                                Explored machine learning concepts and built predictive models using Python, TensorFlow, and data analytics techniques.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content glass-container">
+                            <span class="timeline-date">Next-Gen Integration</span>
+                            <h3 class="timeline-title">AI Agents & Automation</h3>
+                            <p class="timeline-text">
+                                Currently exploring AI agents, workflow automation, and intelligent systems using modern AI tools and APIs.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span class="accent-number">05.</span> Get In Touch</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info-container">
+                        <h3 class="contact-lead-title">Let's build something epic.</h3>
+                        <p class="contact-text">
+                            I'm currently seeking internship and software development opportunities. Feel free to reach out regarding projects, collaborations, or career opportunities.
+                        </p>
+                        <div class="contact-details">
+                            <a href="mailto:upenderdaram11@gmail.com" class="contact-detail-card glass-container">
+                                <i class="fa-regular fa-envelope detail-icon"></i>
+                                <div class="detail-text">
+                                    <span>Email Me</span>
+                                    <strong>upenderdaram11@gmail.com</strong>
+                                </div>
+                            </a>
+                            <a href="https://www.linkedin.com/in/upender-daram-7497502a5/" target="_blank" rel="noopener noreferrer" class="contact-detail-card glass-container">
+                                <i class="fa-brands fa-linkedin-in detail-icon"></i>
+                                <div class="detail-text">
+                                    <span>Connect on LinkedIn</span>
+                                    <strong>linkedin.com/in/upender-daram-7497502a5</strong>
+                                </div>
+                            </a>
+                            <a href="https://github.com/Upender11" target="_blank" rel="noopener noreferrer" class="contact-detail-card glass-container">
+                                <i class="fa-brands fa-github detail-icon"></i>
+                                <div class="detail-text">
+                                    <span>Follow on GitHub</span>
+                                    <strong>github.com/Upender11</strong>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="contact-form-container glass-container">
+                        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                            <!-- Replace with your Web3Forms Access Key to receive emails directly in your inbox. -->
+                            <!-- Get a free key instantly at https://web3forms.com -->
+                            <input type="hidden" name="access_key" value="527366b4-fd7d-4cb4-8fd7-39b773217ad9">
+                            <input type="hidden" name="subject" value="New Portfolio Message from UpenderDaram.dev">
+                            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                            
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Your Message</label>
+                                <textarea id="form-message" name="message" rows="5" required placeholder="Hi Upender, I'd love to connect regarding..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full magnetic-btn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane btn-icon"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="footer-logo">
+                    <span class="logo-bracket">&lt;</span>UD<span class="logo-accent">.dev</span><span class="logo-bracket">&gt;</span>
+                </a>
+                <p>Building software, AI solutions, and meaningful digital experiences.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#journey">Journey</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Upender Daram. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Core Javascript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
